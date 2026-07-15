@@ -1,0 +1,3 @@
+004,Apples,BrandD,0.50,2024-02-22
+005,Bananas,BrandE,0.80,2024-03-29
+006,Mango,BrandF,4.25,2024-06-22
